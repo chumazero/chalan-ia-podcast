@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Chalán IA con Nina</title>
+    <link>https://raw.githubusercontent.com/chumazero/chalan-ia-podcast/main/feed.xml</link>
+    <atom:link href="https://raw.githubusercontent.com/chumazero/chalan-ia-podcast/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Cómo vender más en tu restaurante con WhatsApp, inteligencia artificial, tarjeta de lealtad y clientes que regresan. Platicado por Nina, Marco y Valeria.</description>
+    <language>es-mx</language>
+    <copyright>Chalán IA</copyright>
+    <managingEditor>chumazero@gmail.com (Chalán IA)</managingEditor>
+    <itunes:author>Chalán IA</itunes:author>
+    <itunes:owner>
+      <itunes:name>Chalán IA</itunes:name>
+      <itunes:email>chumazero@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:summary>Cómo vender más en tu restaurante con WhatsApp, inteligencia artificial, tarjeta de lealtad y clientes que regresan. Platicado por Nina, Marco y Valeria.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://raw.githubusercontent.com/chumazero/chalan-ia-podcast/main/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/chumazero/chalan-ia-podcast/main/cover.jpg</url>
+      <title>Chalán IA con Nina</title>
+      <link>https://raw.githubusercontent.com/chumazero/chalan-ia-podcast/main/feed.xml</link>
+    </image>
+    <itunes:category text="Business">
+      <itunes:category text="Marketing"/>
+    </itunes:category>
+    <item>
+      <title>Ventas de Navidad: el plan para vender más y quedarte con el cliente</title>
+      <description>Nina, Marco y Valeria platican el plan de ventas de Navidad para restaurantes: posadas, preventa de Nochebuena, paquetes familiares, WhatsApp y voz con Chalán IA, domicilio con pin, tarjeta de lealtad y cómo ganar enero desde diciembre.</description>
+      <pubDate>Fri, 18 Dec 2026 13:35:51 +0000</pubDate>
+      <guid isPermaLink="false">ep-f81b7c6f-37d0-4d5c-8ffb-a88c81ba11d4</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1167042569836567/5a041cf7-baba-4e77-acf5-62a094b01946/ep-f81b7c6f-37d0-4d5c-8ffb-a88c81ba11d4.mp3" length="15566180" type="audio/mpeg"/>
+      <itunes:author>Chalán IA</itunes:author>
+      <itunes:duration>16:11</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chalán IA: la tarjeta que trae clientes de regreso</title>
+      <description>Nina, Marco y Valeria platican sobre la tarjeta de lealtad de Chalán IA, el menú de pedidos, el domicilio con pin, el bot de WhatsApp y el bot de voz por teléfono.</description>
+      <pubDate>Thu, 17 Dec 2026 18:26:02 +0000</pubDate>
+      <guid isPermaLink="false">ep-818d91c1-77b9-4257-b380-22d17752d1e7</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1167042569836567/5a041cf7-baba-4e77-acf5-62a094b01946/ep-818d91c1-77b9-4257-b380-22d17752d1e7.mp3" length="15330788" type="audio/mpeg"/>
+      <itunes:author>Chalán IA</itunes:author>
+      <itunes:duration>15:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>El sistema completo para vender más en tu restaurante</title>
+      <description>Nina y Alex explican con profundidad cómo WhatsApp, la inteligencia artificial, la tarjeta de lealtad y las estrategias de venta medibles hacen que un restaurante local venda más y logre que sus clientes regresen.</description>
+      <pubDate>Thu, 17 Dec 2026 18:14:18 +0000</pubDate>
+      <guid isPermaLink="false">ep-75e381fb-69b0-48f8-a92e-e73417603e2e</guid>
+      <enclosure url="https://muse.ai/podcasts/media/1167042569836567/5a041cf7-baba-4e77-acf5-62a094b01946/ep-75e381fb-69b0-48f8-a92e-e73417603e2e.mp3" length="14930948" type="audio/mpeg"/>
+      <itunes:author>Chalán IA</itunes:author>
+      <itunes:duration>17:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
